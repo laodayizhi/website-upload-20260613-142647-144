@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="renderer" content="webkit">
+  <meta name="format-detection" content="telephone=no">
+  <title>影片搜索 - 欧美高清影视</title>
+  <meta name="description" content="免费欧美视频在线观看电影电视剧，海量欧美大片在线看无广告。提供最新欧美电影、电视剧、动作片、科幻片免费在线观看，高清画质，中文字幕。">
+  <meta name="keywords" content="影片搜索,欧美电影搜索,欧美电视剧搜索,免费在线观看,欧美高清影视">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="index.html" aria-label="欧美高清影视">
+      <span class="brand-mark">▶</span>
+      <span class="brand-name">欧美高清影视</span>
+    </a>
+    <nav class="desktop-nav" aria-label="主导航">
+        <a class="nav-link " href="index.html">首页</a>
+        <a class="nav-link " href="categories.html">分类</a>
+        <a class="nav-link " href="ranking.html">热播榜</a>
+        <a class="nav-link is-active" href="search.html">搜索</a>
+      <span class="nav-dropdown">
+        <button class="nav-more" type="button">频道</button>
+        <span class="nav-dropdown-panel">
+        <a class="nav-sub-link" href="category/europe-hot.html">欧美</a>
+        <a class="nav-sub-link" href="category/new-movies.html">新片</a>
+        <a class="nav-sub-link" href="category/series-zone.html">剧集</a>
+        <a class="nav-sub-link" href="category/action-crime.html">动作</a>
+        <a class="nav-sub-link" href="category/sci-fi-fantasy.html">科幻</a>
+        <a class="nav-sub-link" href="category/love-drama.html">剧情</a>
+        </span>
+      </span>
+    </nav>
+    <form class="header-search" data-search-form data-root="">
+      <input type="search" name="q" placeholder="搜索影视..." autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+    <button class="mobile-toggle" type="button" data-mobile-toggle aria-label="打开导航">☰</button>
+  </div>
+  <div class="mobile-nav" data-mobile-nav>
+    <form class="mobile-search" data-search-form data-root="">
+      <input type="search" name="q" placeholder="搜索影视..." autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+    <nav aria-label="移动导航">
+      <a class="mobile-link " href="index.html">首页</a>
+      <a class="mobile-link " href="categories.html">分类</a>
+      <a class="mobile-link " href="ranking.html">热播榜</a>
+      <a class="mobile-link is-active" href="search.html">搜索</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="sub-hero search-hero">
+    <div class="sub-hero-inner">
+      <span class="section-kicker purple">影片搜索</span>
+      <h1>搜索免费欧美电影电视剧</h1>
+      <p>输入片名、地区、类型、年份或标签，快速查找可在线观看的影片详情页。</p>
+      <form class="hero-search" data-search-form data-root="">
+        <input id="search-page-input" type="search" name="q" placeholder="搜索影片" autocomplete="off">
+        <button type="submit">搜索</button>
+      </form>
+    </div>
+  </section>
+  <section class="section">
+    <div class="section-heading">
+      <div>
+        <span class="section-kicker green">搜索结果</span>
+        <h2 id="search-heading">影片检索</h2>
+        <p id="search-summary">可通过搜索框查找影片。</p>
+      </div>
+    </div>
+    <div class="movie-grid" data-search-results></div>
+  </section>
+</main>
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <a class="brand brand-footer" href="index.html">
+        <span class="brand-mark">▶</span>
+        <span class="brand-name">欧美高清影视</span>
+      </a>
+      <p>免费欧美视频在线观看电影电视剧，海量欧美大片在线看无广告。提供最新欧美电影、电视剧、动作片、科幻片免费在线观看，高清画质，中文字幕。</p>
+    </div>
+    <div class="footer-links">
+      <h2>影视分类</h2>
+      <div class="footer-link-grid">
+        <a href="category/europe-hot.html">欧美热播</a>
+        <a href="category/new-movies.html">新片速递</a>
+        <a href="category/series-zone.html">剧集专区</a>
+        <a href="category/action-crime.html">动作犯罪</a>
+        <a href="category/sci-fi-fantasy.html">科幻奇幻</a>
+        <a href="category/love-drama.html">爱情剧情</a>
+        <a href="category/suspense-thriller.html">悬疑惊悚</a>
+        <a href="category/comedy-family.html">喜剧家庭</a>
+        <a href="category/asia-choice.html">亚洲精选</a>
+        <a href="category/classic-library.html">经典片库</a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <h2>快捷入口</h2>
+      <div class="footer-link-grid small">
+        <a href="index.html#featured">精选推荐</a>
+        <a href="ranking.html">热播榜</a>
+        <a href="categories.html">分类频道</a>
+        <a href="search.html">影片搜索</a>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 欧美高清影视 · 高清电影电视剧在线观看</div>
+</footer>
+
+<script src="assets/search-data.js"></script>
+<script type="module" src="assets/app.js"></script>
+<script>
+var _hmt = _hmt || [];
+(function() {
+  var hm = document.createElement("script");
+  hm.src = "https://hm.baidu.com/hm.js?95df08bc498ee0333203841fd6fee1eb";
+  var s = document.getElementsByTagName("script")[0]; 
+  s.parentNode.insertBefore(hm, s);
+})();
+</script>
+</body>
+</html>
